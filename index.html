@@ -2,424 +2,171 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  />
-
-  <meta
-    name="description"
-    content="SmartPaste AI — Copy more. Paste smarter."
-  />
-
-  <title>SmartPaste AI — Copy More. Paste Smarter.</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SmartPaste AI — the intelligent clipboard for faster, smarter workflows." />
+  <title>SmartPaste AI — Copy more. Paste smarter.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <div class="page-noise"></div>
+  <div class="aurora aurora-one"></div><div class="aurora aurora-two"></div>
+  <div class="grid"></div><div class="stars" id="stars"></div>
 
-  <!-- Animated background -->
-  <div class="background">
-    <div class="aurora aurora-one"></div>
-    <div class="aurora aurora-two"></div>
-    <div class="aurora aurora-three"></div>
-
-    <div class="grid"></div>
-
-    <div class="noise"></div>
-
-    <div class="particles" id="particles"></div>
-  </div>
-
-
-  <!-- Navigation -->
-  <header class="navbar">
-
-    <a href="#" class="brand">
-
-      <div class="brand-icon">
-
-        <div class="logo-card logo-card-back"></div>
-
-        <div class="logo-card logo-card-middle"></div>
-
-        <div class="logo-card logo-card-front">
-
-          <span></span>
-          <span></span>
-          <span></span>
-
-        </div>
-
+  <header class="nav-wrap">
+    <nav class="nav glass">
+      <a class="brand" href="#home" aria-label="SmartPaste AI home">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span>SmartPaste <b>AI</b></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home">Home</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
       </div>
-
-      <div class="brand-text">
-
-        <strong>SmartPaste</strong>
-
-        <span>AI</span>
-
+      <div class="nav-actions">
+        <span class="version"><em></em> Latest <b>v1.0.0</b></span>
+        <a class="nav-download" href="#download">Download <span>↗</span></a>
       </div>
-
-    </a>
-
-
-    <div class="nav-right">
-
-      <div class="version-badge">
-
-        <span class="status-dot"></span>
-
-        <span>Latest</span>
-
-        <strong>v1.0.0</strong>
-
-      </div>
-
-    </div>
-
+    </nav>
   </header>
 
-
-  <!-- Main hero -->
-  <main class="hero">
-
-    <!-- Left content -->
-    <section class="hero-content">
-
-      <div class="eyebrow">
-
-        <span class="eyebrow-dot"></span>
-
-        THE INTELLIGENT CLIPBOARD
-
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span> THE INTELLIGENT CLIPBOARD</div>
+        <h1>Copy more.<br>Paste <span>smarter.</span></h1>
+        <p>SmartPaste AI transforms your clipboard into a seamless, intelligent workflow. Copy multiple pieces of text and paste them in perfect sequence — without switching back and forth.</p>
+        <div class="hero-buttons">
+          <a href="#download" class="btn primary magnetic"><span class="os-icon windows">⊞</span><span><small>Download for</small>Windows</span><b>→</b></a>
+          <a href="#download" class="btn secondary magnetic"><span class="os-icon apple">●</span><span><small>Download for</small>macOS</span><b>→</b></a>
+        </div>
+        <div class="hero-meta"><span>✦</span> Free to download <i></i> Windows & macOS</div>
       </div>
 
-
-      <h1>
-
-        Copy more.
-
-        <span>Paste smarter.</span>
-
-      </h1>
-
-
-      <p class="hero-description">
-
-        SmartPaste AI transforms your clipboard into a seamless,
-        intelligent workflow. Copy multiple pieces of text and paste
-        them in perfect sequence — without switching back and forth.
-
-      </p>
-
-
-      <!-- Download buttons -->
-      <div class="download-buttons">
-
-        <a
-          href="#"
-          class="download-button windows-button"
-          id="windowsDownload"
-        >
-
-          <span class="button-icon windows-icon">
-
-            <i></i>
-            <i></i>
-            <i></i>
-            <i></i>
-
-          </span>
-
-          <span class="button-text">
-
-            <small>Download for</small>
-
-            <strong>Windows</strong>
-
-          </span>
-
-          <span class="button-arrow">→</span>
-
-        </a>
-
-
-        <a
-          href="#"
-          class="download-button mac-button"
-          id="macDownload"
-        >
-
-          <span class="button-icon apple-icon">
-
-            <span class="apple-body">●</span>
-
-            <span class="apple-leaf">◆</span>
-
-          </span>
-
-          <span class="button-text">
-
-            <small>Download for</small>
-
-            <strong>macOS</strong>
-
-          </span>
-
-          <span class="button-arrow">→</span>
-
-        </a>
-
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core">
+          <div class="core-ring ring1"></div><div class="core-ring ring2"></div>
+          <div class="clipboard-core"><div class="paper back"></div><div class="paper mid"></div><div class="paper front"><i></i><i></i><i></i></div></div>
+          <span class="core-dot d1"></span><span class="core-dot d2"></span><span class="core-dot d3"></span>
+        </div>
+        <article class="float-card card-one" data-tilt>
+          <div class="card-top"><span><i class="violet"></i> CLIP 01</span><small>NOW</small></div>
+          <h3>Build smarter workflows with less effort.</h3>
+          <div class="card-bottom"><small>Text</small><b>Saved</b></div>
+        </article>
+        <article class="float-card card-two" data-tilt>
+          <div class="card-top"><span><i class="cyan"></i> CLIP 02</span><small>READY</small></div>
+          <h3>Your clipboard, organized automatically.</h3>
+          <div class="card-bottom"><small>Text</small><b>Queued</b></div>
+        </article>
+        <article class="float-card card-three" data-tilt>
+          <div class="card-top"><span><i class="pink"></i> CLIP 03</span><small>NEXT</small></div>
+          <h3>Copy once. Paste in perfect sequence.</h3>
+          <div class="card-bottom"><small>Text</small><b>Ready</b></div>
+        </article>
       </div>
-
-
-      <div class="system-note">
-
-        <span>✦</span>
-
-        Free to download
-
-        <span class="note-line"></span>
-
-        Windows & macOS
-
-      </div>
-
     </section>
 
-
-    <!-- Right visual -->
-    <section class="visual-stage" id="visualStage">
-
-      <div class="orbit orbit-one"></div>
-
-      <div class="orbit orbit-two"></div>
-
-      <div class="orbit orbit-three"></div>
-
-
-      <!-- Floating clip 1 -->
-      <article
-        class="clip-card clip-card-one floating-card"
-        data-depth="20"
-      >
-
-        <div class="clip-top">
-
-          <span class="clip-label">
-
-            <span class="clip-dot purple"></span>
-
-            CLIP 01
-
-          </span>
-
-          <span class="clip-time">NOW</span>
-
-        </div>
-
-
-        <p>
-
-          Build smarter workflows with less effort.
-
-        </p>
-
-
-        <div class="clip-bottom">
-
-          <span>Text</span>
-
-          <span class="clip-status">Saved</span>
-
-        </div>
-
-      </article>
-
-
-      <!-- Floating clip 2 -->
-      <article
-        class="clip-card clip-card-two floating-card"
-        data-depth="35"
-      >
-
-        <div class="clip-top">
-
-          <span class="clip-label">
-
-            <span class="clip-dot cyan"></span>
-
-            CLIP 02
-
-          </span>
-
-          <span class="clip-time">READY</span>
-
-        </div>
-
-
-        <p>
-
-          Your clipboard, organized automatically.
-
-        </p>
-
-
-        <div class="clip-bottom">
-
-          <span>Text</span>
-
-          <span class="clip-status">Queued</span>
-
-        </div>
-
-      </article>
-
-
-      <!-- Floating clip 3 -->
-      <article
-        class="clip-card clip-card-three floating-card"
-        data-depth="50"
-      >
-
-        <div class="clip-top">
-
-          <span class="clip-label">
-
-            <span class="clip-dot pink"></span>
-
-            CLIP 03
-
-          </span>
-
-          <span class="clip-time">NEXT</span>
-
-        </div>
-
-
-        <p>
-
-          Copy once. Paste in perfect sequence.
-
-        </p>
-
-
-        <div class="clip-bottom">
-
-          <span>Text</span>
-
-          <span class="clip-status">Ready</span>
-
-        </div>
-
-      </article>
-
-
-      <!-- Central AI core -->
-      <div class="ai-core">
-
-        <div class="core-ring ring-one"></div>
-
-        <div class="core-ring ring-two"></div>
-
-        <div class="core-ring ring-three"></div>
-
-        <div class="core-glow"></div>
-
-
-        <div class="core-logo">
-
-          <div class="core-card core-card-back"></div>
-
-          <div class="core-card core-card-middle"></div>
-
-          <div class="core-card core-card-front">
-
-            <span></span>
-
-            <span></span>
-
-            <span></span>
-
-          </div>
-
-        </div>
-
-      </div>
-
-
-      <!-- Data flow lines -->
-      <svg
-        class="flow-lines"
-        viewBox="0 0 700 650"
-        aria-hidden="true"
-      >
-
-        <path
-          class="flow-path flow-path-one"
-          d="M115 170 C250 190, 290 250, 350 310"
-        />
-
-        <path
-          class="flow-path flow-path-two"
-          d="M555 180 C470 220, 430 260, 365 320"
-        />
-
-        <path
-          class="flow-path flow-path-three"
-          d="M490 500 C430 450, 405 410, 365 360"
-        />
-
-      </svg>
-
-
-      <!-- Moving flow points -->
-      <span class="flow-particle particle-one"></span>
-
-      <span class="flow-particle particle-two"></span>
-
-      <span class="flow-particle particle-three"></span>
-
+    <section class="trust reveal">
+      <p>BUILT FOR FASTER, SMARTER WORKFLOWS</p>
+      <div><span>⌘</span><span>⌘K</span><span>AI</span><span>∞</span><span>⌘V</span></div>
     </section>
 
+    <section class="section workflow" id="how-it-works">
+      <div class="section-head reveal">
+        <div><span class="kicker">01 — WORKFLOW</span><h2>Three steps.<br><em>Zero friction.</em></h2></div>
+        <p>SmartPaste stays quietly in the background and turns repeated copy-paste work into one smooth, uninterrupted flow.</p>
+      </div>
+      <div class="workflow-line"></div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step-num">01</div><div class="step-icon copy-icon"><span></span><span></span></div>
+          <h3>Copy everything</h3><p>Copy multiple pieces of text from any app. SmartPaste automatically captures each clip.</p>
+          <span class="step-tag">GLOBAL CAPTURE</span>
+        </article>
+        <article class="step reveal">
+          <div class="step-num">02</div><div class="step-icon queue-icon"><span></span><span></span><span></span></div>
+          <h3>AI organizes it</h3><p>Your clips are saved in order, searchable, and ready inside one intelligent queue.</p>
+          <span class="step-tag">SMART QUEUE</span>
+        </article>
+        <article class="step reveal">
+          <div class="step-num">03</div><div class="step-icon paste-icon">⌘V</div>
+          <h3>Paste in sequence</h3><p>Press paste repeatedly. SmartPaste delivers the next clip automatically — no switching required.</p>
+          <span class="step-tag">SEQUENTIAL PASTE</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="demo section reveal">
+      <div class="demo-copy">
+        <span class="kicker">LIVE WORKFLOW</span>
+        <h2>Your clipboard,<br><em>finally in order.</em></h2>
+        <p>See the queue move forward as you paste. Every clip stays exactly where it belongs.</p>
+        <ul><li><span>✓</span> Capture from any application</li><li><span>✓</span> Keep the original copy order</li><li><span>✓</span> Paste without opening SmartPaste</li></ul>
+      </div>
+      <div class="demo-window glass">
+        <div class="window-bar"><div><i></i><i></i><i></i></div><span>SmartPaste AI</span><b>⌘K</b></div>
+        <div class="window-body">
+          <div class="queue-title"><span>Recent Clips</span><small>3 queued</small></div>
+          <div class="clip-row active"><b>01</b><p>Project meeting notes and action items...</p><span>NOW</span></div>
+          <div class="clip-row"><b>02</b><p>Client feedback for the landing page...</p><span>NEXT</span></div>
+          <div class="clip-row"><b>03</b><p>Final deployment checklist...</p><span>READY</span></div>
+          <div class="paste-progress"><span>Sequential paste</span><div><i></i></div><b>1 / 3</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="section-head reveal">
+        <div><span class="kicker">02 — FEATURES</span><h2>Small tool.<br><em>Serious power.</em></h2></div>
+        <p>Designed around the workflow that matters: copy freely, stay focused, and paste exactly what you need.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card featured reveal"><div class="feature-glow"></div><span class="feature-no">01</span><div class="feature-icon">✦</div><h3>Global clipboard engine</h3><p>Capture copied text from anywhere, even when SmartPaste is closed or minimized.</p><div class="mini-visual"><span></span><span></span><span></span><b>Captured automatically</b></div></article>
+        <article class="feature-card reveal"><span class="feature-no">02</span><div class="feature-icon">⌘</div><h3>Sequential paste</h3><p>Turn repeated paste actions into a smooth, ordered workflow.</p><a href="#download">Explore feature <b>→</b></a></article>
+        <article class="feature-card reveal"><span class="feature-no">03</span><div class="feature-icon">⌕</div><h3>Instant search</h3><p>Find any saved clip in seconds with a fast keyboard-first search.</p><a href="#download">Explore feature <b>→</b></a></article>
+        <article class="feature-card reveal"><span class="feature-no">04</span><div class="feature-icon">▦</div><h3>Collections</h3><p>Group important clips into clean, reusable collections.</p><a href="#download">Explore feature <b>→</b></a></article>
+        <article class="feature-card reveal"><span class="feature-no">05</span><div class="feature-icon">⌁</div><h3>Privacy first</h3><p>Your workflow stays local, focused, and under your control.</p><a href="#download">Explore feature <b>→</b></a></article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-card glass reveal">
+        <div class="about-orb"><span>J</span></div>
+        <div class="about-copy"><span class="kicker">BUILT WITH PURPOSE</span><h2>Designed by <em>Jitendra Singh.</em></h2><p>SmartPaste AI was created to remove the tiny interruptions that quietly slow down modern work. The goal is simple: make copy-paste feel effortless, intelligent, and beautifully organized.</p><div class="about-tags"><span>DESKTOP APP</span><span>PRODUCT DESIGN</span><span>AI WORKFLOW</span></div></div>
+        <div class="about-stat"><b>01</b><span>Focused product.<br>Built to save time.</span></div>
+      </div>
+    </section>
+
+    <section class="download section" id="download">
+      <div class="download-glow"></div>
+      <div class="download-inner reveal">
+        <span class="kicker">READY WHEN YOU ARE</span>
+        <h2>Copy more.<br><em>Start smarter.</em></h2>
+        <p>Download SmartPaste AI and make your clipboard work the way it always should have.</p>
+        <div class="download-actions">
+          <a href="#" class="btn primary magnetic"><span class="os-icon windows">⊞</span><span><small>Download for</small>Windows</span><b>→</b></a>
+          <a href="#" class="btn secondary magnetic"><span class="os-icon apple">●</span><span><small>Download for</small>macOS</span><b>→</b></a>
+        </div>
+        <small class="download-note">Free to download · Windows & macOS · v1.0.0</small>
+      </div>
+    </section>
   </main>
 
-
-  <!-- Bottom information -->
-  <footer class="footer">
-
-    <div class="footer-left">
-
-      <span class="footer-line"></span>
-
-      <span>
-
-        Designed & Developed by
-
-        <strong>Jitendra Singh</strong>
-
-      </span>
-
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i></span><span>SmartPaste <b>AI</b></span></a><p>The intelligent clipboard built for faster and smarter workflows.</p></div>
+      <div class="footer-col"><b>PRODUCT</b><a href="#how-it-works">How It Works</a><a href="#features">Features</a><a href="#download">Download</a></div>
+      <div class="footer-col"><b>INFORMATION</b><a href="#about">About</a><a href="#">Release Notes</a><a href="#">Privacy</a></div>
     </div>
-
-
-    <div class="footer-right">
-
-      <span>SMARTPASTE AI</span>
-
-      <span class="footer-dot"></span>
-
-      <span>2026</span>
-
-    </div>
-
+    <div class="footer-bottom"><span>© 2026 SmartPaste AI. Built by Jitendra Singh.</span><span>DESIGNED FOR FOCUS <i></i> BUILT FOR FLOW</span></div>
   </footer>
-
-
   <script src="script.js"></script>
-
 </body>
 </html>

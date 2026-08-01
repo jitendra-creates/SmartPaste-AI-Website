@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <meta
+    name="description"
+    content="SmartPaste AI — Copy more. Paste smarter."
+  />
+
+  <title>SmartPaste AI — Copy More. Paste Smarter.</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Animated background -->
+  <div class="background">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="aurora aurora-three"></div>
+
+    <div class="grid"></div>
+
+    <div class="noise"></div>
+
+    <div class="particles" id="particles"></div>
+  </div>
+
+
+  <!-- Navigation -->
+  <header class="navbar">
+
+    <a href="#" class="brand">
+
+      <div class="brand-icon">
+
+        <div class="logo-card logo-card-back"></div>
+
+        <div class="logo-card logo-card-middle"></div>
+
+        <div class="logo-card logo-card-front">
+
+          <span></span>
+          <span></span>
+          <span></span>
+
+        </div>
+
+      </div>
+
+      <div class="brand-text">
+
+        <strong>SmartPaste</strong>
+
+        <span>AI</span>
+
+      </div>
+
+    </a>
+
+
+    <div class="nav-right">
+
+      <div class="version-badge">
+
+        <span class="status-dot"></span>
+
+        <span>Latest</span>
+
+        <strong>v1.0.0</strong>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <!-- Main hero -->
+  <main class="hero">
+
+    <!-- Left content -->
+    <section class="hero-content">
+
+      <div class="eyebrow">
+
+        <span class="eyebrow-dot"></span>
+
+        THE INTELLIGENT CLIPBOARD
+
+      </div>
+
+
+      <h1>
+
+        Copy more.
+
+        <span>Paste smarter.</span>
+
+      </h1>
+
+
+      <p class="hero-description">
+
+        SmartPaste AI transforms your clipboard into a seamless,
+        intelligent workflow. Copy multiple pieces of text and paste
+        them in perfect sequence — without switching back and forth.
+
+      </p>
+
+
+      <!-- Download buttons -->
+      <div class="download-buttons">
+
+        <a
+          href="#"
+          class="download-button windows-button"
+          id="windowsDownload"
+        >
+
+          <span class="button-icon windows-icon">
+
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+
+          </span>
+
+          <span class="button-text">
+
+            <small>Download for</small>
+
+            <strong>Windows</strong>
+
+          </span>
+
+          <span class="button-arrow">→</span>
+
+        </a>
+
+
+        <a
+          href="#"
+          class="download-button mac-button"
+          id="macDownload"
+        >
+
+          <span class="button-icon apple-icon">
+
+            <span class="apple-body">●</span>
+
+            <span class="apple-leaf">◆</span>
+
+          </span>
+
+          <span class="button-text">
+
+            <small>Download for</small>
+
+            <strong>macOS</strong>
+
+          </span>
+
+          <span class="button-arrow">→</span>
+
+        </a>
+
+      </div>
+
+
+      <div class="system-note">
+
+        <span>✦</span>
+
+        Free to download
+
+        <span class="note-line"></span>
+
+        Windows & macOS
+
+      </div>
+
+    </section>
+
+
+    <!-- Right visual -->
+    <section class="visual-stage" id="visualStage">
+
+      <div class="orbit orbit-one"></div>
+
+      <div class="orbit orbit-two"></div>
+
+      <div class="orbit orbit-three"></div>
+
+
+      <!-- Floating clip 1 -->
+      <article
+        class="clip-card clip-card-one floating-card"
+        data-depth="20"
+      >
+
+        <div class="clip-top">
+
+          <span class="clip-label">
+
+            <span class="clip-dot purple"></span>
+
+            CLIP 01
+
+          </span>
+
+          <span class="clip-time">NOW</span>
+
+        </div>
+
+
+        <p>
+
+          Build smarter workflows with less effort.
+
+        </p>
+
+
+        <div class="clip-bottom">
+
+          <span>Text</span>
+
+          <span class="clip-status">Saved</span>
+
+        </div>
+
+      </article>
+
+
+      <!-- Floating clip 2 -->
+      <article
+        class="clip-card clip-card-two floating-card"
+        data-depth="35"
+      >
+
+        <div class="clip-top">
+
+          <span class="clip-label">
+
+            <span class="clip-dot cyan"></span>
+
+            CLIP 02
+
+          </span>
+
+          <span class="clip-time">READY</span>
+
+        </div>
+
+
+        <p>
+
+          Your clipboard, organized automatically.
+
+        </p>
+
+
+        <div class="clip-bottom">
+
+          <span>Text</span>
+
+          <span class="clip-status">Queued</span>
+
+        </div>
+
+      </article>
+
+
+      <!-- Floating clip 3 -->
+      <article
+        class="clip-card clip-card-three floating-card"
+        data-depth="50"
+      >
+
+        <div class="clip-top">
+
+          <span class="clip-label">
+
+            <span class="clip-dot pink"></span>
+
+            CLIP 03
+
+          </span>
+
+          <span class="clip-time">NEXT</span>
+
+        </div>
+
+
+        <p>
+
+          Copy once. Paste in perfect sequence.
+
+        </p>
+
+
+        <div class="clip-bottom">
+
+          <span>Text</span>
+
+          <span class="clip-status">Ready</span>
+
+        </div>
+
+      </article>
+
+
+      <!-- Central AI core -->
+      <div class="ai-core">
+
+        <div class="core-ring ring-one"></div>
+
+        <div class="core-ring ring-two"></div>
+
+        <div class="core-ring ring-three"></div>
+
+        <div class="core-glow"></div>
+
+
+        <div class="core-logo">
+
+          <div class="core-card core-card-back"></div>
+
+          <div class="core-card core-card-middle"></div>
+
+          <div class="core-card core-card-front">
+
+            <span></span>
+
+            <span></span>
+
+            <span></span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Data flow lines -->
+      <svg
+        class="flow-lines"
+        viewBox="0 0 700 650"
+        aria-hidden="true"
+      >
+
+        <path
+          class="flow-path flow-path-one"
+          d="M115 170 C250 190, 290 250, 350 310"
+        />
+
+        <path
+          class="flow-path flow-path-two"
+          d="M555 180 C470 220, 430 260, 365 320"
+        />
+
+        <path
+          class="flow-path flow-path-three"
+          d="M490 500 C430 450, 405 410, 365 360"
+        />
+
+      </svg>
+
+
+      <!-- Moving flow points -->
+      <span class="flow-particle particle-one"></span>
+
+      <span class="flow-particle particle-two"></span>
+
+      <span class="flow-particle particle-three"></span>
+
+    </section>
+
+  </main>
+
+
+  <!-- Bottom information -->
+  <footer class="footer">
+
+    <div class="footer-left">
+
+      <span class="footer-line"></span>
+
+      <span>
+
+        Designed & Developed by
+
+        <strong>Jitendra Singh</strong>
+
+      </span>
+
+    </div>
+
+
+    <div class="footer-right">
+
+      <span>SMARTPASTE AI</span>
+
+      <span class="footer-dot"></span>
+
+      <span>2026</span>
+
+    </div>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

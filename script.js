@@ -13,3 +13,66 @@ document.querySelectorAll(".magnetic").forEach(btn=>{btn.addEventListener("mouse
 const sections=[...document.querySelectorAll("main section[id]")],links=[...document.querySelectorAll(".nav-links a")];window.addEventListener("scroll",()=>{let current="home";sections.forEach(s=>{if(scrollY>=s.offsetTop-180)current=s.id});links.forEach(l=>l.classList.toggle("active",l.getAttribute("href")==="#"+current))},{passive:true});
 
 document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();a.style.transform="scale(.96)";setTimeout(()=>a.style.transform="",160)}));
+
+
+// =========================================
+// SMARTPASTE DOWNLOAD BUTTON FORCE FIX
+// =========================================
+
+const smartPasteReleaseUrl =
+  "https://github.com/jitendra-creates/SmartPaste-AI/releases";
+
+
+// Hero aur download section ke
+// saare download buttons select karo
+
+const smartPasteDownloadButtons =
+  document.querySelectorAll(
+
+    ".hero-buttons .btn, .download-actions .btn"
+
+  );
+
+
+// Har download button par direct click handler
+
+smartPasteDownloadButtons.forEach(
+
+  (button) => {
+
+    button.addEventListener(
+
+      "click",
+
+      (event) => {
+
+        // Kisi purane handler ko click rokne mat do
+
+        event.preventDefault();
+
+        event.stopPropagation();
+
+        event.stopImmediatePropagation();
+
+
+        // GitHub Releases new tab me kholo
+
+        window.open(
+
+          smartPasteReleaseUrl,
+
+          "_blank",
+
+          "noopener,noreferrer"
+
+        );
+
+      },
+
+      true
+
+    );
+
+  }
+
+);

@@ -15,64 +15,16 @@ const sections=[...document.querySelectorAll("main section[id]")],links=[...docu
 document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();a.style.transform="scale(.96)";setTimeout(()=>a.style.transform="",160)}));
 
 
-// =========================================
-// SMARTPASTE DOWNLOAD BUTTON FORCE FIX
-// =========================================
-
-const smartPasteReleaseUrl =
-  "https://github.com/jitendra-creates/SmartPaste-AI/releases";
-
-
-// Hero aur download section ke
-// saare download buttons select karo
-
-const smartPasteDownloadButtons =
-  document.querySelectorAll(
-
-    ".hero-buttons .btn, .download-actions .btn"
-
-  );
-
-
-// Har download button par direct click handler
-
-smartPasteDownloadButtons.forEach(
-
-  (button) => {
-
-    button.addEventListener(
-
-      "click",
-
-      (event) => {
-
-        // Kisi purane handler ko click rokne mat do
-
-        event.preventDefault();
-
-        event.stopPropagation();
-
-        event.stopImmediatePropagation();
-
-
-        // GitHub Releases new tab me kholo
-
-        window.open(
-
-          smartPasteReleaseUrl,
-
-          "_blank",
-
-          "noopener,noreferrer"
-
-        );
-
-      },
-
-      true
-
-    );
-
-  }
-
+document.querySelectorAll('a[href="#"]').forEach(
+  a => a.addEventListener(
+    "click",
+    e => {
+      e.preventDefault();
+      a.style.transform = "scale(.96)";
+      setTimeout(
+        () => a.style.transform = "",
+        160
+      );
+    }
+  )
 );
